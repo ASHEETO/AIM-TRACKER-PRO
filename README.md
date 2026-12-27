@@ -47,7 +47,7 @@ The project focuses on practicing Python fundamentals, object-oriented structure
 
 ```bash
 git clone https://github.com/ASHEETO/Aim-Tracker-Pro.git
-cd Aim-Tracker-Pro
+cd AIM-TRACKER-PRO
 python3 aim_tracker.py
 ```
 
